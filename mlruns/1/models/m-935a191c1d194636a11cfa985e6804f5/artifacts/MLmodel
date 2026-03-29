@@ -1,0 +1,22 @@
+artifact_path: file:C:/Users/Aakash/OneDrive/Desktop/Fraud-Detection-MLOps/mlruns/1/models/m-935a191c1d194636a11cfa985e6804f5/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.14.2
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.10.1
+model_id: m-935a191c1d194636a11cfa985e6804f5
+model_size_bytes: 314784
+model_uuid: m-935a191c1d194636a11cfa985e6804f5
+prompts: null
+run_id: ac95aee101f74f93a9a87333cecbc04b
+utc_time_created: '2026-03-29 12:23:58.401994'

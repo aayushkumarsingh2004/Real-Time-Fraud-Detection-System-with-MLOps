@@ -1,0 +1,14 @@
+# Virtual Environments
+venv/
+env/
+
+# Massive Datasets (GitHub limit is 100MB)
+data/
+*.csv
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# MLflow tracking db (optional to ignore, but good practice)
+mlflow.db
